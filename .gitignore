@@ -19,3 +19,5 @@ log/
 # OS generated files #
 .DS_Store
 Thumbs.db
+
+.gradle/8.14.3/
